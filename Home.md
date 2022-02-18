@@ -26,3 +26,8 @@ Our Riptide Demo will have two parts: a Creator setting up their account and adv
 * The Creator will log back into the site and see he has a new fan!
 * In the table on his page he will see the fans contact information, the amount they paid, the expiration date of that access
 * Beneath the table his stats will show that he has 1 active fan and 0.25SOL in revenue
+
+# Other Future Ideas
+* Profile pages of creators with the ability to search according to categories
+* Leaderboard showing top earning creators
+* Have the ability to stake instead of just subscribing so that the Fan can get benefit too
