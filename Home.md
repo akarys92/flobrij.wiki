@@ -4,12 +4,14 @@ Our Riptide Demo will have two parts: a Creator setting up their account and adv
 ## Creator Demo
 * The Creator will go to flobrij.io/ and click the login button
 * They will login using their Phantom wallet (that has an alias creator.sol) and be taken to their page at flobrij.io/creator.sol
-* Their page will start out saying they have no active campaigns with a button to create one. They will click the button to create a new campaign. 
-* They will then fill out a form that allows them to name the support level (they enter "Superfan"), specify the monthly SOL (0.25) that Fans will need to pay to maintain that support level, and a description of what that support level provides (access to a private discord). 
+* Their page will have two sections, one on top with their active campaigns (there are none right now) with a button to create a new one and a bottom section detailing their active fanbase
+* The top section will start out saying they have no active campaigns. They will click the button to create a new campaign. 
+* They will then fill out a form that allows them to name the support level (they enter "Superfan"), specify the monthly SOL (0.25) that Fans will need to pay to maintain that support level. 
+* They will then select what that support level provides (access to a private discord in this case) from a drop down of other options. They'll finally enter the url for their discord server. 
 * They will click 'Save' and be prompted to pay a small network and storage fee for this configuration (this needs to be decentralized so stored on chain or in a decentralized storage?)
 * Once that is set the page will change to have boxes describing their active support campaigns at the top (only the one previously created will be shown) 
-     * Below the active campaigns section there will be a table displaying their active fans (this will be empty for now)
-     * Below the table will be some statistics on how many active fans they have and their total income
+* In the bottom section there will be a table displaying active fans (there will be none for now)
+* Below the table will be some statistics on how many active fans they have and their total income
 * Finally, they will add a link to "flobrij.io/creator.sol" to their twitter
 
 ## Fan Demo
