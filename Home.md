@@ -33,3 +33,15 @@ Our Riptide Demo will have two parts: a Creator setting up their account and adv
 * Profile pages of creators with the ability to search according to categories
 * Leaderboard showing top earning creators
 * Have the ability to stake instead of just subscribing so that the Fan can get benefit too
+
+# Project Areas: 
+These are scoped areas that can be worked on as distinct projects. 
+
+## Creator Campaigns: 
+* We need a way for creators to create "campaigns" for their fans to subscribe to. As always this needs to be decentralized. 
+* A campaign will have 4 parts that the creator can specify or update: 
+   * A title
+   * A monthly support amount to maintain this membership
+   * A length limitted description
+   * A perk that the subscription level gives access to
+* Creators should be able to do all CRUD operations on a campaign. 
